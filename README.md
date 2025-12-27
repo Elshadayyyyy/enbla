@@ -18,7 +18,7 @@
 ## Launch Owner Credentials
 To access the management dashboard, launch owners must select their launch and enter the specific password.
 | Launch Name | Password |
-|             |        |
+| :--- | :--- |
 | **Kibnesh** | `Kibnesh123` |
 | **Workers** | `Workers123` |
 | **KK_Green** | `KK_Green123` |
