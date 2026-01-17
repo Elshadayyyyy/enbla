@@ -28,3 +28,11 @@ To access the management dashboard, launch owners must select their launch and e
 * Implementation of a file-based database to save menu changes after closing.
 * Graphical User Interface (GUI) instead of console based system.
 * Integration with actual mobile payment APIs.
+
+
+  ## Group members 
+- Edilawit Legesse....... ETS 0462/17
+- Edlawit Safework .......ETS 0464/17
+- Elroe Melaku ...........ETS 0485/17
+- Elshaday Alem ......... ETS 0488/17
+- Elyas Demamu ...........ETS 0489/17
